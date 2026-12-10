@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Galaxy Guided Access</string>
+    <string name="accessibility_description">Слушает только кнопки громкости во время вручную запущенного сеанса. Удерживайте «Громкость +» и «Громкость −» одновременно, чтобы завершить сеанс помощника.</string>
+</resources>
